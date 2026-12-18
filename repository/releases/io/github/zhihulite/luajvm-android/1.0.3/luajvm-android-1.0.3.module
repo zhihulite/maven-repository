@@ -1,0 +1,361 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.zhihulite",
+    "module": "luajvm-android",
+    "version": "1.0.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.zhihulite",
+          "module": "luajvm-core-android",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat-resources",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "androidx.recyclerview",
+          "module": "recyclerview",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-splashscreen",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.swiperefreshlayout",
+          "module": "swiperefreshlayout",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.transition",
+          "module": "transition",
+          "version": {
+            "requires": "1.7.2"
+          }
+        },
+        {
+          "group": "androidx.viewpager",
+          "module": "viewpager",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.viewpager2",
+          "module": "viewpager2",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "com.github.bumptech.glide",
+          "module": "glide",
+          "version": {
+            "requires": "5.0.10"
+          }
+        },
+        {
+          "group": "com.github.zhihulite",
+          "module": "material-components-android",
+          "version": {
+            "requires": "1.14.0"
+          }
+        },
+        {
+          "group": "com.github.Baseflow",
+          "module": "PhotoView",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luajvm-android-1.0.3.aar",
+          "url": "luajvm-android-1.0.3.aar",
+          "size": 318742,
+          "sha512": "69f9dd3fd424a6b99eaea69f2e978bada4f3e24eeb1354783dfe9d7e806deee9e47d184801e8cbd1ec464227507653438863e792c9b54a3f1337d330c298b161",
+          "sha256": "1807bc14d68fc9d29f0d463ae1c08b7c171a86bd66518711a5178e989409258b",
+          "sha1": "04fff4e46402d50f6b5e14139b7fe739babd94e1",
+          "md5": "9be76e6eee77555e0b8cb7bac4488c87"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.documentfile",
+          "module": "documentfile",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.preference",
+          "module": "preference",
+          "version": {
+            "requires": "1.2.1"
+          }
+        },
+        {
+          "group": "com.linkedin.dexmaker",
+          "module": "dexmaker",
+          "version": {
+            "requires": "2.28.6"
+          }
+        },
+        {
+          "group": "io.github.zhihulite",
+          "module": "luajvm-core-android",
+          "version": {
+            "requires": "1.0.3"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity",
+          "version": {
+            "requires": "1.13.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat-resources",
+          "version": {
+            "requires": "1.8.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core",
+          "version": {
+            "requires": "1.19.1"
+          }
+        },
+        {
+          "group": "androidx.fragment",
+          "module": "fragment",
+          "version": {
+            "requires": "1.9.1"
+          }
+        },
+        {
+          "group": "androidx.recyclerview",
+          "module": "recyclerview",
+          "version": {
+            "requires": "1.4.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-splashscreen",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.swiperefreshlayout",
+          "module": "swiperefreshlayout",
+          "version": {
+            "requires": "1.2.0"
+          }
+        },
+        {
+          "group": "androidx.transition",
+          "module": "transition",
+          "version": {
+            "requires": "1.7.2"
+          }
+        },
+        {
+          "group": "androidx.viewpager",
+          "module": "viewpager",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.viewpager2",
+          "module": "viewpager2",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "androidx.webkit",
+          "module": "webkit",
+          "version": {
+            "requires": "1.18.0"
+          }
+        },
+        {
+          "group": "com.github.bumptech.glide",
+          "module": "glide",
+          "version": {
+            "requires": "5.0.10"
+          }
+        },
+        {
+          "group": "com.github.zhihulite",
+          "module": "material-components-android",
+          "version": {
+            "requires": "1.14.0"
+          }
+        },
+        {
+          "group": "com.github.Baseflow",
+          "module": "PhotoView",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "luajvm-android-1.0.3.aar",
+          "url": "luajvm-android-1.0.3.aar",
+          "size": 318742,
+          "sha512": "69f9dd3fd424a6b99eaea69f2e978bada4f3e24eeb1354783dfe9d7e806deee9e47d184801e8cbd1ec464227507653438863e792c9b54a3f1337d330c298b161",
+          "sha256": "1807bc14d68fc9d29f0d463ae1c08b7c171a86bd66518711a5178e989409258b",
+          "sha1": "04fff4e46402d50f6b5e14139b7fe739babd94e1",
+          "md5": "9be76e6eee77555e0b8cb7bac4488c87"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "luajvm-android-1.0.3-sources.jar",
+          "url": "luajvm-android-1.0.3-sources.jar",
+          "size": 196595,
+          "sha512": "7f2b51ecefc90510c86933f0d3698996e36ed3d1fe23386326c7ddc44b2b43c4731ce8ed9a221c320c41e95d517c6edde2cbbe28612409d4e5f24584a7f7cf89",
+          "sha256": "f7ae1e7f122f52cbe1e781ba2b352ef397210fdd1780cf2e59d4653b18a330ea",
+          "sha1": "4e62a2620637a0042e1945a5d65c9ec3a19373c4",
+          "md5": "f2bfcb80b84ac3ae7b299aefae73b6ab"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseJavaDocPublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "luajvm-android-1.0.3-javadoc.jar",
+          "url": "luajvm-android-1.0.3-javadoc.jar",
+          "size": 1186337,
+          "sha512": "55a87ded671f6dd49d04d1d6b90602c7fc0d7ece31369ed8493bb6bbae4c1431fbe9efe6345efdf061d2b7256e4ffe2d22623dc81b28c33337712e5332f74cf4",
+          "sha256": "5f38a19ecbb9ca505c57a09112bb1030fb0c7d5922855901c7aecbfd82a6e370",
+          "sha1": "5f6428604c3e96e0cd76972e4d15ea213aeec8b9",
+          "md5": "389cfcc58366261ac136530114f9398f"
+        }
+      ]
+    }
+  ]
+}
