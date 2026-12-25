@@ -1,0 +1,100 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.zhihulite",
+    "module": "luajvm-core",
+    "version": "1.1.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "luajvm-core-1.1.1.jar",
+          "url": "luajvm-core-1.1.1.jar",
+          "size": 731924,
+          "sha512": "ee2739bd32c69f6edce2e31b5643fab35bb606aa1b42311e0922214f86a3160e967c24728285ebb5c61794054736872c2cc9efe9d77ca005acb1f187965c6578",
+          "sha256": "1293f3ac4a8371b69256d6165fe399cdafb4d5f366de1a42d89b9b035f934099",
+          "sha1": "d0802082460c11b1df76c5552d2ff9611285bd6c",
+          "md5": "36ddbc499173234690dc6ef9b2f8627a"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "luajvm-core-1.1.1.jar",
+          "url": "luajvm-core-1.1.1.jar",
+          "size": 731924,
+          "sha512": "ee2739bd32c69f6edce2e31b5643fab35bb606aa1b42311e0922214f86a3160e967c24728285ebb5c61794054736872c2cc9efe9d77ca005acb1f187965c6578",
+          "sha256": "1293f3ac4a8371b69256d6165fe399cdafb4d5f366de1a42d89b9b035f934099",
+          "sha1": "d0802082460c11b1df76c5552d2ff9611285bd6c",
+          "md5": "36ddbc499173234690dc6ef9b2f8627a"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "luajvm-core-1.1.1-sources.jar",
+          "url": "luajvm-core-1.1.1-sources.jar",
+          "size": 442259,
+          "sha512": "549eabf412b28e3d5b4af7e2ae11d73cb2979864b435a0eb8dca87d9e559d734f5386548c1cde9760993ff7f3231017f6684cf3195957f2d7766c2653864158c",
+          "sha256": "22d1d9e4adfb6ceb3b026ed42e5d6be3b972aa3be959dc1b5f2ab1ea9c454f64",
+          "sha1": "62e16fe9e7882176b0fb5d2363dc4feba351e4d0",
+          "md5": "cd3c611b3638d960c7f7704707d56b7f"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "luajvm-core-1.1.1-javadoc.jar",
+          "url": "luajvm-core-1.1.1-javadoc.jar",
+          "size": 711666,
+          "sha512": "74eb8a630b0576bb6c67637f7734911c05ad65879071bbfa6a8b798d7ace87303d39dc0e234a6eec92ee2eff1bb6780672ef8e86bdc1610de1172c5534623395",
+          "sha256": "763b550a380df9f2e5835eca7f8c31f41036f72ec070ba50f0b7fd732c08ba80",
+          "sha1": "4257330589dd8debfee97b67ac96f006883c238d",
+          "md5": "0bf6ca1109daf4c338b28a9323cf5959"
+        }
+      ]
+    }
+  ]
+}
